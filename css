@@ -1,0 +1,41 @@
+<!DOCTYPE >
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>css box model example</title>
+    <style type="text/css">
+        .example1 {
+            width: 220px;
+            background-color: yellow;
+            padding: 0px;
+            border: 0px;
+            margin: 0px;
+        }
+        .example2 {
+            width: 220px;
+            background-color: rebeccapurple;
+            padding: 50px;
+            border: 5px solid black;
+            margin: 40px 20px;
+        }
+        hr{
+            background-color: red;
+            background-color: green;
+            padding: 50px;
+            border: 5px ssolid black;
+            margin: 40px 20px;
+        }
+        hr{
+            background-color: red;
+        }
+    </style>
+</head>
+<body>
+    <h1>box model</h1>
+    <hr>
+    <p class="example1">my content example1</p>
+    <hr style="width: 10%; height: 10px; color: aqua;">
+    <p class="example2"> my content example 2</p>
+    <hr style="width: 20%; height: 1px; color: aqua;">
+</body>
+</html>
